@@ -2,7 +2,9 @@
 
 ## Overview
 
-- This repository serves as a centralized collection of SQL-based data analysis performed across various data analytics projects. It brings together SQL scripts, queries, analytical solutions, and database operations developed while working with real-world datasets across different industries and business domains.
+- This repository serves as a centralized collection of SQL-based data analysis performed across various data analytics projects.
+
+- It brings together SQL scripts, queries, analytical solutions, and database operations developed while working with real-world datasets across different industries and business domains.
 
 - The primary objective of this repository is to demonstrate my SQL proficiency, analytical thinking, problem-solving abilities, and ability to transform raw data into meaningful and actionable business insights.
 
