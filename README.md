@@ -116,7 +116,7 @@ Depending on the project requirements, these files may include:
 
 ## Project Domains
 
-The projects included in this repository cover various analytical domains, such as:
+- The projects included in this repository cover various analytical domains, such as:
 
 - Automotive and sales analytics
 - E-commerce analytics
@@ -129,11 +129,11 @@ The projects included in this repository cover various analytical domains, such 
 
 ## Relationship with Individual Project Repositories
 
-This repository is not a replacement for the individual end-to-end project repositories.
+- This repository is not a replacement for the individual end-to-end project repositories.
 
-Many of the projects involve multiple analytical tools, including SQL, Python, and Power BI. The SQL components are consolidated here, while the complete project repositories may contain datasets, Python notebooks, Power BI dashboards, detailed documentation, findings, and business recommendations.
+- Many of the projects involve multiple analytical tools, including SQL, Python, and Power BI. The SQL components are consolidated here, while the complete project repositories may contain datasets, Python notebooks, Power BI dashboards, detailed documentation, findings, and business recommendations.
 
-Explore my complete data analytics portfolio:
+- Explore my complete data analytics portfolio:
 
 [Data Analytics Portfolio](https://github.com/DivyaBasantray/Data-Analytics-Portfolio)
 
