@@ -151,7 +151,7 @@ Explore my complete data analytics portfolio:
 
 ## Repository Status
 
-This repository is continuously updated as I complete new data analytics projects, explore additional SQL techniques, and strengthen my analytical and database querying skills.
+- This repository is continuously updated as I complete new data analytics projects, explore additional SQL techniques, and strengthen my analytical and database querying skills.
 
 ## Author
 
