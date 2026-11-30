@@ -104,7 +104,7 @@ Depending on the project requirements, these files may include:
 
 ## Analytical Approach
 
-The general analytical workflow followed across projects includes:
+- The general analytical workflow followed across projects includes:
 
 1. Understanding the business problem and dataset.
 2. Exploring the data structure and identifying data quality issues.
