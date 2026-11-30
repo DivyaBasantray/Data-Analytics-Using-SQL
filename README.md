@@ -90,7 +90,7 @@
 
 ## Repository Organization
 
-The repository is organized by individual projects. Each project contains its corresponding SQL scripts or SQL-based analytical notebooks.
+- The repository is organized by individual projects. Each project contains its corresponding SQL scripts or SQL-based analytical notebooks.
 
 Depending on the project requirements, these files may include:
 
