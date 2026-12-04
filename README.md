@@ -1,5 +1,5 @@
 # Data Analytics with SQL
-
+ 
 ## Overview
 
 - This repository serves as a centralized collection of SQL-based data analysis performed across various data analytics projects.
