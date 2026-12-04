@@ -1,4 +1,4 @@
-# Data Analytics with SQL 
+# Data Analytics with SQL
 
 ## Overview
 
